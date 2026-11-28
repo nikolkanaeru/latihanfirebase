@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "924618014804",
+    "project_id": "annaziel-c374b",
+    "storage_bucket": "annaziel-c374b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924618014804:android:6319bbb4b56a27a88dedc1",
+        "android_client_info": {
+          "package_name": "com.example.latihanfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBr0Ej_E4dw3mm93KCQg9xr8JBoxB26zt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
