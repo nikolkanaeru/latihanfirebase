@@ -1,17 +1,43 @@
-# latihanfirebase
+# Latihan Firebase - Flutter
 
-A new Flutter project.
+Aplikasi Flutter sederhana yang memakai Firebase Authentication untuk login
+dan Firebase Cloud Messaging (FCM) untuk mendapatkan token notifikasi.
 
-## Getting Started
+## Identitas Mahasiswa
 
-This project is a starting point for a Flutter application.
+| Keterangan    | Data                |
+| ------------- | ------------------- |
+| Nama          | Muhamad Azmi Ma'mun |
+| NIM           | 1124160154          |
+| Program Studi | Teknik Informatika  |
+| Kelas         | TI SE M 2024        |
 
-A few resources to get you started if this is your first Flutter project:
+## Tampilan Aplikasi
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+**Izin notifikasi**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<p align="center">
+  <img src="screenshots/Notifikasi.jpeg" width="260">
+</p>
+
+**Halaman login**
+
+<p align="center">
+  <img src="screenshots/Login Awal .jpeg" width="260">
+</p>
+
+**Dashboard setelah login dan FCM Token**
+
+<p align="center">
+  <img src="screenshots/Berhasil.jpeg" width="260">
+</p>
+
+## Cara Menjalankan
+
+Pastikan Flutter SDK dan konfigurasi Firebase sudah tersedia
+(`lib/firebase_options.dart` dan `android/app/google-services.json`).
+
+```bash
+flutter pub get
+flutter run
+```
